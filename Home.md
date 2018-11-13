@@ -2,7 +2,7 @@
 
 Millest teeme: Server hosting teenuse veebilehtleht. Eesmärgiks on luua ettevõttele moodne veebileht.
 
-## Vahelehed:
+## Vahelehed
 * Avaleht
 * Teenused -> Dedicated -> Serveri Cloud -> Pilv Web -> Võrk
 * Meist
