@@ -9,9 +9,9 @@ Millest teeme: Server hosting teenuse veebileht. Eesmärgiks on luua ettevõttel
 * Kontakt
 
 ## Meeskonna tööjaotus
-*Layout -> Andry Kõre
-*Javascript -> Mathias Plans 
-*Sisu -> Martin Mihkelsaar (Tabelid ja muud asjad)
+* Layout -> Andry Kõre
+* Javascript -> Mathias Plans 
+* Sisu -> Martin Mihkelsaar (Tabelid ja muud asjad)
 
 ## Töö protsess
 Alguses oli plaanis luua leht Reactiga, kuid otsustasime, et selle õppimine nõuaks liiga kaua aega, sest meeskond on HTML/CSS-iga kogenum.
