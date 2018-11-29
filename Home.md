@@ -1,6 +1,6 @@
 # Sissejuhatus erialasse veebileht - Grupp C
 
-Millest teeme: Server hosting teenuse veebilehtleht. Eesmärgiks on luua ettevõttele moodne veebileht.
+Millest teeme: Server hosting teenuse veebileht. Eesmärgiks on luua ettevõttele moodne veebileht.
 
 ## Vahelehed
 * Avaleht
