@@ -23,3 +23,6 @@ Me olime JavaScripti osas liiga ambitsioonikad: tahtsime, et 'Osta' nupp annaks 
 Elementide paigutamine vastavalt ekraani suurusele paika saada.
 
 Teksti väljamõtlemine veebilehe jaoks oli suhteliselt raske.
+
+## Mida me õppisime?
+JavaScripti ja HTMLi, kuidas neid koos kasutada. Kuidas kasutada CSSi. React on palju mugavam-
